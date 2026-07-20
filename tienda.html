@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECNO-ROPA | Tienda</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="img/icon tienda.png">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-logo" href="index.html">
+        <i class="bi bi-bootstrap-fill"></i>TECNO-ROPA.COM
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto text-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Más</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="blog.html"><i class="bi bi-journal-text me-1"></i>Blog</a></li>
+              <li><a class="dropdown-item" href="noticias.html"><i class="bi bi-megaphone me-1"></i>Noticias</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== NUESTROS PRODUCTOS ===================== -->
+  <section class="container py-5">
+    <h2 class="section-title text-center mb-4">Nuestros Productos</h2>
+
+    <!-- TABS -->
+    <ul class="nav nav-tabs mb-4" id="tiendaTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="ropa-tab" data-bs-toggle="tab" data-bs-target="#ropa" type="button" role="tab">Ropa</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="tecnologia-tab" data-bs-toggle="tab" data-bs-target="#tecnologia" type="button" role="tab">Tecnología</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="novedad-tab" data-bs-toggle="tab" data-bs-target="#novedad" type="button" role="tab">
+          Novedad <span class="badge bg-warning text-dark badge-novedad">Nuevo</span>
+        </button>
+      </li>
+    </ul>
+
+    <div class="tab-content" id="tiendaTabsContent">
+
+      <!-- ROPA -->
+      <div class="tab-pane fade show active" id="ropa" role="tabpanel">
+        <h5 class="mb-3">Categoría Ropa</h5>
+        <div class="row g-4">
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 shadow-soft">
+              <span class="badge bg-danger badge-oferta">Oferta -30%</span>
+              <img src="img/camiseta de hombre.jpg" class="card-img-top" alt="Camiseta de hombre">
+              <div class="card-body">
+                <h5 class="card-title">Camiseta para hombres</h5>
+                <p class="card-text text-muted">Poliéster 100% con un diseño de la seleccion peruana y con una firma de Paolo Guerrero en la etiqueta.</p>
+                <div class="d-flex gap-2">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="Disponible en tallas S, M, L, XL">
+                    <i class="bi bi-tags"></i> Ver tallas
+                  </button>
+                  <button type="button" class="btn btn-outline-secondary btn-sm">
+                    <i class="bi bi-truck"></i> Envío?
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 shadow-soft">
+              <span class="badge bg-danger badge-oferta">Oferta -25%</span>
+              <img src="img/camiseta de mujer.jpeg" class="card-img-top" alt="Camiseta de mujer">
+              <div class="card-body">
+                <h5 class="card-title">Camisa para mujeres</h5>
+                <p class="card-text text-muted">Diseño de una camiseta al estilo coreano con una fibra suave y lindo.</p>
+                <div class="d-flex gap-2">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="Disponible en tallas XS, S, M, L">
+                    <i class="bi bi-tags"></i> Ver tallas
+                  </button>
+                  <button type="button" class="btn btn-outline-secondary btn-sm">
+                    <i class="bi bi-truck"></i> Envío?
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 shadow-soft">
+              <span class="badge bg-danger badge-oferta">Oferta -45%</span>
+              <img src="img/toy story.jpg" class="card-img-top" alt="Camiseta de niño">
+              <div class="card-body">
+                <h5 class="card-title">Polos para niño</h5>
+                <p class="card-text text-muted">Estas camisetas tienen el diseño perfecto para los engreidos de la casa con los mejores estampados de las mejores caricaturas .</p>
+                <div class="d-flex gap-2">
+                  <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="Disponible en tallas 6, 8, 10, 12">
+                    <i class="bi bi-tags"></i> Ver tallas
+                  </button>
+                  <button type="button" class="btn btn-outline-secondary btn-sm">
+                    <i class="bi bi-truck"></i> Envío?
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- TECNOLOGÍA -->
+      <div class="tab-pane fade" id="tecnologia" role="tabpanel">
+        <h5 class="mb-3">Categoría Tecnología</h5>
+        <div class="row g-4">
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 shadow-soft">
+              <img src="img/hp.jpg" class="card-img-top" alt="Laptop HP">
+              <div class="card-body">
+                <h5 class="card-title">Laptop HP</h5>
+                <p class="card-text text-muted">Máximo rendimiento y almacenamiento para desarrolladores de programación como usted el que esta leeyendo esto .</p>
+                <button type="button" class="btn btn-success btn-sm" data-bs-toggle="tooltip" title="16GB RAM, 512GB SSD, Procesador i7">
+                  Ver Especificaciones
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 shadow-soft">
+              <img src="img/redmi 15 pro.jpg" class="card-img-top" alt="Laptop ACER">
+              <div class="card-body">
+                <h5 class="card-title">RedmiNote Pro 15</h5>
+                <p class="card-text text-muted">El Redmi Note 15 Pro es un celular con una gran cámara de 200 MP y una batería gigante de 6580 mAh. Su pantalla es grande y brillante para ver videos bajo el sol. sorprendente no?</p>
+                <button type="button" class="btn btn-success btn-sm" data-bs-toggle="tooltip" title="Procesador: MediaTek Dimensity 7400 UltraMemoria RAM: 8 GB o 12 GBAlmacenamiento: 256 GB o 512 GB">
+                  Ver Especificaciones
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 shadow-soft">
+              <img src="img/redmi tablet.jpeg" class="card-img-top" alt="Laptop APPLE">
+              <div class="card-body">
+                <h5 class="card-title">Redmi Pad 2</h5>
+                <p class="card-text text-muted"> es una tablet económica de Xiaomi orientada al consumo multimedia y tareas básicas. Equipada con una pantalla de 11 pulgadas (resolución 2.5K y 90 Hz), procesador MediaTek Helio G100-Ultra, 4 GB de RAM, 128 GB de almacenamiento y batería de 9000 mAh</p>
+                <button type="button" class="btn btn-success btn-sm" data-bs-toggle="tooltip" title="Procesador: MediaTek Helio G100-Ultra.Memoria: 4 GB de RAM + 128 GB de memoria interna (expandible hasta 2 TB mediante tarjeta MicroSD).Batería: 9000 mAh con soporte para carga rápida de 18 W.">
+                  Ver Especificaciones
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- NOVEDAD -->
+      <div class="tab-pane fade" id="novedad" role="tabpanel">
+        <h5 class="mb-3">Novedades de la semana</h5>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card product-card h-100 shadow-soft">
+              <span class="badge bg-warning text-dark badge-oferta">Nuevo</span>
+              <img src="img/promos ropa + accesorios.jpg" class="card-img-top" alt="Combo Ropa + Accesorios">
+              <div class="card-body">
+                <h5 class="card-title">Promo de Ropa + Accesorios</h5>
+                <p class="card-text text-muted">Edición limitada con envío gratuito.</p>
+                <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="Stock limitado: solo 20 unidades">
+                  Ver más
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer-custom py-3 mt-auto">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-center gap-2">
+      <small>No olvides de seguirnos en nuestras redes</small>
+      <small>TECNO-ROPA &copy; 2026</small>
+      <div>
+        <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="me-3"><i class="bi bi-youtube"></i></a>
+        <a href="#"><i class="bi bi-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Activar todos los tooltips de la página
+    document.addEventListener('DOMContentLoaded', function () {
+      var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+      tooltipTriggerList.forEach(function (el) {
+        new bootstrap.Tooltip(el);
+      });
+    });
+  </script>
+</body>
+</html>

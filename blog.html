@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECNO-ROPA | Blog</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="img/blog icon.png">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-logo" href="index.html">
+        <i class="bi bi-bootstrap-fill"></i>TECNO-ROPA.COM
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto text-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">Más</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item active" href="blog.html"><i class="bi bi-journal-text me-1"></i>Blog</a></li>
+              <li><a class="dropdown-item" href="noticias.html"><i class="bi bi-megaphone me-1"></i>Noticias</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== BLOG ===================== -->
+  <section class="container py-5">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Nuestro Blog de Tecnologías y Ropa</h2>
+      <p class="section-subtitle">Artículos sobre diseño web, desarrollo y las últimas tendencias en Bootstrap.</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- ARTÍCULOS -->
+      <div class="col-12 col-lg-8">
+        <h4 class="mb-3">Últimas Entradas</h4>
+
+        <div class="card mb-4 shadow-soft">
+          <div class="row g-0">
+            <div class="col-12 col-md-4">
+              <img src="img/logo tecno.ropa.png" class="img-fluid rounded-start blog-card-img h-100 w-100" alt="Grid System Bootstrap 5">
+            </div>
+            <div class="col-12 col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Bienvenidos a Tecno-ropa</h5>
+                <p class="card-text">Tu destino ideal para conectar con los mejores gadgets tecnológicos y vestir con las últimas tendencias de moda.</p>
+                <p class="card-text"><small class="text-muted"><i class="bi bi-calendar3"></i> Publicado el 15 de Octubre, 2024</small></p>
+                <a href="#" class="btn btn-primary btn-sm">Leer Artículo Completo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb-4 shadow-soft">
+          <div class="row g-0">
+            <div class="col-12 col-md-4">
+              <img src="img/tecno-ropa1.png" class="img-fluid rounded-start blog-card-img h-100 w-100" alt="Clases de utilidad">
+            </div>
+            <div class="col-12 col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Conecta tu estilo en tecno.ropa</h5>
+                <p class="card-text">Fusionamos la innovación digital con prendas únicas para tu día a día.</p>
+                <p class="card-text"><small class="text-muted"><i class="bi bi-calendar3"></i> Publicado el 1 de Noviembre, 2024</small></p>
+                <a href="#" class="btn btn-primary btn-sm">Leer Artículo Completo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card mb-4 shadow-soft">
+          <div class="row g-0">
+            <div class="col-12 col-md-4">
+              <img src="img/tecno.ropa2.png" class="img-fluid rounded-start blog-card-img h-100 w-100" alt="Componentes interactivos">
+            </div>
+            <div class="col-12 col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">El futuro de la tecnología y la moda está aquí</h5>
+                <p class="card-text">Explora nuestro catálogo y equipa tu vida con lo último en dispositivos y outfits modernos.</p>
+                <p class="card-text"><small class="text-muted"><i class="bi bi-calendar3"></i> Publicado el 20 de Noviembre, 2024</small></p>
+                <a href="#" class="btn btn-primary btn-sm">Leer Artículo Completo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="col-12 col-lg-4">
+        <div class="card shadow-soft mb-4">
+          <div class="card-header bg-primary text-white">Categorías Populares</div>
+          <ul class="list-group list-group-flush categoria-list">
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              Celulares, tablets y laptops de buena calidad <span class="badge bg-primary rounded-pill">14</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              Ropa con los mejores diseños <span class="badge bg-primary rounded-pill">8</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              Ropas y Tecnologias de ultima generación <span class="badge bg-primary rounded-pill">21</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card shadow-soft">
+          <div class="card-body">
+            <h5 class="card-title">Sobre Nosotros</h5>
+            <p class="card-text text-muted">Somos una tienda dedicado al bienestar y preferencias de nuestros clientes.</p>
+            <a href="nosotros.html" class="btn btn-outline-primary btn-sm">Conócenos</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer-custom py-3 mt-auto">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-center gap-2">
+      <small>Curso de Diseño y Desarrollo Web</small>
+      <small>Evaluación Integral Isil &copy; 2026-I</small>
+      <div>
+        <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="me-3"><i class="bi bi-youtube"></i></a>
+        <a href="#"><i class="bi bi-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

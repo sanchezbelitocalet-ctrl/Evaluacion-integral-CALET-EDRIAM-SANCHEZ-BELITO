@@ -1,0 +1,176 @@
+/* =========================================================
+   estilos.css - Estilos personalizados
+   Evaluación Integral - Diseño y Desarrollo Web - ISIL
+   ========================================================= */
+
+:root {
+  --brand-blue: #1e6fd9;
+  --brand-blue-dark: #0d47a1;
+  --brand-dark: #16191d;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  color: #212529;
+  background-color: #f8f9fa;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar-brand-logo {
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+.navbar-brand-logo .bi {
+  color: #fff;
+  margin-right: .35rem;
+}
+
+.navbar-custom {
+  background-color: var(--brand-blue) !important;
+}
+
+.navbar-custom .nav-link {
+  font-weight: 500;
+}
+
+.navbar-custom .nav-link.active {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* ---------- FOOTER ---------- */
+.footer-custom {
+  background-color: var(--brand-dark);
+  color: #ced4da;
+}
+
+.footer-custom a {
+  color: #ced4da;
+  transition: color .2s ease-in-out;
+}
+
+.footer-custom a:hover {
+  color: #ffffff;
+}
+
+/* ---------- HERO / CAROUSEL ---------- */
+.carousel-caption-box {
+  background-color: rgba(255, 255, 255, 0.55);
+  border-radius: .5rem;
+  padding: 1.5rem 2rem;
+  backdrop-filter: blur(2px);
+}
+
+.carousel-item img {
+  height: 420px;
+  object-fit: cover;
+  filter: brightness(0.95);
+}
+
+/* ---------- SECCIONES GENERALES ---------- */
+.section-title {
+  font-weight: 700;
+}
+
+.section-subtitle {
+  color: #6c757d;
+}
+
+/* ---------- GRID ICONS (index) ---------- */
+.grid-icon {
+  font-size: 2.2rem;
+  color: var(--brand-blue);
+  margin-bottom: .75rem;
+}
+
+.grid-card {
+  border: 1px solid #dee2e6;
+  border-radius: .6rem;
+  transition: transform .2s ease, box-shadow .2s ease;
+  height: 100%;
+}
+
+.grid-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .08);
+}
+
+/* ---------- NOSOTROS ---------- */
+#scroll-content {
+  height: 260px;
+  overflow-y: auto;
+  border: 1px solid #dee2e6;
+  border-radius: .5rem;
+  padding: 1rem 1.25rem;
+  background-color: #ffffff;
+}
+
+.list-group-item.active {
+  background-color: var(--brand-blue);
+  border-color: var(--brand-blue);
+}
+
+/* ---------- TIENDA ---------- */
+.product-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: .6rem;
+}
+
+.product-card .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.badge-oferta {
+  position: absolute;
+  top: .6rem;
+  right: .6rem;
+  z-index: 2;
+}
+
+.badge-novedad {
+  font-size: .65rem;
+  vertical-align: middle;
+}
+
+/* ---------- CONTACTO ---------- */
+.map-frame {
+  width: 100%;
+  height: 260px;
+  border: 0;
+  border-radius: .5rem;
+}
+
+.table-horarios td, .table-horarios th {
+  vertical-align: middle;
+}
+
+/* ---------- BLOG ---------- */
+.blog-card-img {
+  min-height: 180px;
+  object-fit: cover;
+}
+
+.categoria-list .badge {
+  float: right;
+}
+
+/* ---------- NOTICIAS ---------- */
+.alert-item {
+  border-left: 5px solid transparent;
+}
+
+.alert-item.alert-success { border-left-color: #198754; }
+.alert-item.alert-danger  { border-left-color: #dc3545; }
+.alert-item.alert-warning { border-left-color: #ffc107; }
+
+/* ---------- UTILIDADES EXTRA ---------- */
+.rounded-xl { border-radius: 1rem; }
+.shadow-soft { box-shadow: 0 .3rem .8rem rgba(0,0,0,.06); }
+
+@media (max-width: 767.98px) {
+  .carousel-item img { height: 260px; }
+  #scroll-content { height: 200px; }
+}
